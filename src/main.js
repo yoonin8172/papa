@@ -140,8 +140,8 @@ function choiceCard(choice, hasAnswered) {
   return `
     <button class="choice-card ${revealedClass} ${answerClass} ${selectedClass} ${resultClass}" data-choice-id="${choice.id}" ${disabled}>
       <span class="poster">
-        <img src="${choice.image}" alt="${choice.title} ${choice.role}" loading="lazy">
-        <span class="poster-fallback" aria-hidden="true">${choice.title}</span>
+        <img src="${choice.image}" alt="${choice.title} ${choice.role}" data-character-id="${choice.id}" loading="lazy">
+        <span class="poster-fallback" aria-hidden="true"></span>
         ${selectedClass ? `<span class="result-overlay">${resultText}</span>` : ''}
       </span>
     </button>

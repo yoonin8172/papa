@@ -19,7 +19,6 @@ body {
   min-width: 320px;
   min-height: 100vh;
   margin: 0;
-  overflow: hidden;
   background: #ffffff;
 }
 
@@ -31,8 +30,8 @@ button {
   display: flex;
   flex-direction: column;
   width: min(100%, 430px);
-  height: 100vh;
-  height: 100dvh;
+  min-height: 100vh;
+  min-height: 100dvh;
   margin: 0 auto;
   padding: 14px 12px 12px;
 }
@@ -63,15 +62,11 @@ h1 {
 
 .choice-area {
   display: grid;
-  flex: 1 1 auto;
-  grid-template-rows: repeat(2, minmax(0, 1fr));
   gap: 8px;
-  min-height: 0;
 }
 
 .choice-card {
   display: block;
-  min-height: 0;
   overflow: hidden;
   padding: 0;
   border: 1px solid #dddddd;
@@ -107,7 +102,7 @@ h1 {
   position: relative;
   display: block;
   width: 100%;
-  height: 100%;
+  aspect-ratio: 16 / 9;
   overflow: hidden;
   background: #eeeeee;
 }
@@ -119,6 +114,12 @@ h1 {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center;
+}
+
+.poster img[data-character-id="kyungseok"] {
+  object-fit: contain;
+  object-position: center;
 }
 
 .poster img[hidden],
