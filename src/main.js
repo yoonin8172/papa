@@ -1,6 +1,4 @@
-import './style.css'
-
-const imagePath = (fileName) => `${import.meta.env.BASE_URL}images/${fileName}`
+const imagePath = (fileName) => `./public/images/${fileName}`
 
 const sadDads = [
   {
